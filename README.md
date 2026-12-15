@@ -50,3 +50,6 @@ Open project.ipynb in Colab, set the runtime to GPU, run all.
 
 * project.ipynb: Complete notebook with saved outputs and implementation.
 * README.md: Project documentation.
+
+Name: Shaykhaa Mujri Alotaibi
+* GitHub : https://github.com/SDAIAAcademy 
